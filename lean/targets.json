@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-235533-95DC-WuA227244ConjectureThreeLeastPrimeDivisor149",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For $m\\in\\mathbb{N}$, let $a(m)$ be the least prime divisor of the integer\n\n$$G(m)=\\bigl(2^{2^m}+1\\bigr)\\,2^{2^{2^m}}-1.$$\n\nInterpret Wu’s coverage clause as exclusion from the two index progressions of Conjectures 1 and 2. For every $n\\in\\mathbb{N}$ satisfying both conditions\n\n$$\n\\begin{aligned}\n&\\neg\\exists k_1\\in\\mathbb{N}\\quad 72n+32=20k_1+16,\\\\\n&\\neg\\exists k_2\\in\\mathbb{N}\\quad 72n+32=220k_2+8.\n\\end{aligned}\n$$\n\nprove that\n\n$$a(72n+32)=149.$$",
+          "title": "Wu’s OEIS A227244 Conjecture 3 on the least prime divisor",
+          "value": "The conditional equality determines the least prime divisor across the full infinite family of indices outside the progressions in the first two conjectures."
+        },
+        "zh": {
+          "statement": "对每个 $m\\in\\mathbb{N}$，令 $a(m)$ 为下列整数的最小素因子。\n\n$$G(m)=\\bigl(2^{2^m}+1\\bigr)\\,2^{2^{2^m}}-1.$$\n\n这里将 Wu 所说的“未被猜想 1 和 2 覆盖”解释为下标不属于这两个猜想的等差数列。对每个同时满足以下两个条件的 $n\\in\\mathbb{N}$，\n\n$$\n\\begin{aligned}\n&\\neg\\exists k_1\\in\\mathbb{N}\\quad 72n+32=20k_1+16,\\\\\n&\\neg\\exists k_2\\in\\mathbb{N}\\quad 72n+32=220k_2+8.\n\\end{aligned}\n$$\n\n证明\n\n$$a(72n+32)=149.$$",
+          "title": "Chai Wah Wu 关于最小素因子的 OEIS A227244 猜想 3",
+          "value": "该条件等式确定了整条无限等差数列上剔除前两个猜想所覆盖的下标后，各项的最小素因子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Chai Wah Wu"
+        ],
+        "locator": "Revision 54, Conjecture 3 in the FORMULA field of Wu’s contribution dated 10 July 2026. Conjectures 1 and 2 in the same contribution specify the two progressions. The NAME field defines the sequence.",
+        "path": "README.md",
+        "prior_credit": "Chai Wah Wu posed the conjecture. The fixed TrureTuring theorem proves the conditional interpretation in terms of progression membership, including primality, divisibility and the lower bound for every prime divisor.",
+        "revision": "8b0195a202ad73617e4e510d2e5931b1a2ff44ea",
+        "sha256": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751"
+      },
+      "state": "preparing",
+      "target_digest": "90ed5b8e0cd45769936a072ca72f1591e15271bfbcb71707f601005740212d6e"
+    }
+  }
 }
