@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every $n\\in\\mathbb{N}$ satisfying both conditions",
+      "id": "domain",
+      "lean_fragment": "∀ n : ℕ,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$G(m)=\\bigl(2^{2^m}+1\\bigr)\\,2^{2^{2^m}}-1.$$",
+      "id": "integer-definition",
+      "lean_fragment": "(((2 : ℤ) ^ (2 ^ (72*n+32)) + 1) *\n      2 ^ (2 ^ (2 ^ (72*n+32))) - 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "&\\neg\\exists k_1\\in\\mathbb{N}\\quad 72n+32=20k_1+16,",
+      "id": "first-exclusion",
+      "lean_fragment": "(¬ ∃ k : ℕ, 72*n+32 = 20*k+16) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "&\\neg\\exists k_2\\in\\mathbb{N}\\quad 72n+32=220k_2+8.",
+      "id": "second-exclusion",
+      "lean_fragment": "(¬ ∃ k : ℕ, 72*n+32 = 220*k+8) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$a(72n+32)=149.$$",
+      "id": "least-prime-divisor",
+      "lean_fragment": "Nat.Prime 149 ∧\n    (149 : ℤ) ∣ (((2 : ℤ) ^ (2 ^ (72*n+32)) + 1) *\n      2 ^ (2 ^ (2 ^ (72*n+32))) - 1) ∧\n    ∀ q : ℕ, Nat.Prime q →\n      (q : ℤ) ∣ (((2 : ℤ) ^ (2 ^ (72*n+32)) + 1) *\n        2 ^ (2 ^ (2 ^ (72*n+32))) - 1) → 149 ≤ q",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-8b0195a202ad73617e4e510d2e5931b1a2ff44ea",
+  "reading": {
+    "en": {
+      "contribution": "The target expresses the entire conditional equality by asserting that 149 is prime, divides the specified integer, and is at most every prime divisor of that integer.",
+      "credit": "Chai Wah Wu posed Conjecture 3 in the FORMULA field of OEIS A227244 on July 10, 2026. Revision 54 preserves it. Trureturing supplies a fixed Lean proof of the disclosed progression membership interpretation.",
+      "motivation": "Determine the smallest prime divisor of a family of rapidly growing integers at every index in Wu’s third progression outside the first two conjectures’ index progressions.",
+      "statement": "For $m\\in\\mathbb{N}$, let $a(m)$ be the least prime divisor of the integer\n\n$$G(m)=\\bigl(2^{2^m}+1\\bigr)\\,2^{2^{2^m}}-1.$$\n\nInterpret Wu’s coverage clause as exclusion from the two index progressions of Conjectures 1 and 2. For every $n\\in\\mathbb{N}$ satisfying both conditions\n\n$$\n\\begin{aligned}\n&\\neg\\exists k_1\\in\\mathbb{N}\\quad 72n+32=20k_1+16,\\\\\n&\\neg\\exists k_2\\in\\mathbb{N}\\quad 72n+32=220k_2+8.\n\\end{aligned}\n$$\n\nprove that\n\n$$a(72n+32)=149.$$",
+      "title": "Wu’s OEIS A227244 Conjecture 3 on the least prime divisor"
+    },
+    "zh": {
+      "contribution": "命题将条件等式完整表示为三个要求，即一百四十九是素数、整除指定整数，并且不大于该整数的任意素因子。",
+      "credit": "Chai Wah Wu 于二零二六年七月十日在整数数列在线百科全书 A227244 的 FORMULA 栏提出猜想三，第五十四版保留该提问。Trureturing 提供按已明确说明的等差数列下标解释得到的固定 Lean 证明。",
+      "motivation": "确定迅速增长的一族整数的最小素因子，覆盖 Wu 的第三条等差数列中剔除前两个猜想所覆盖下标后的全部自然数参数。",
+      "statement": "对每个 $m\\in\\mathbb{N}$，令 $a(m)$ 为下列整数的最小素因子。\n\n$$G(m)=\\bigl(2^{2^m}+1\\bigr)\\,2^{2^{2^m}}-1.$$\n\n这里将 Wu 所说的“未被猜想 1 和 2 覆盖”解释为下标不属于这两个猜想的等差数列。对每个同时满足以下两个条件的 $n\\in\\mathbb{N}$，\n\n$$\n\\begin{aligned}\n&\\neg\\exists k_1\\in\\mathbb{N}\\quad 72n+32=20k_1+16,\\\\\n&\\neg\\exists k_2\\in\\mathbb{N}\\quad 72n+32=220k_2+8.\n\\end{aligned}\n$$\n\n证明\n\n$$a(72n+32)=149.$$",
+      "title": "Chai Wah Wu 关于最小素因子的 OEIS A227244 猜想 3"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-235533-95DC-WuA227244ConjectureThreeLeastPrimeDivisor149",
+  "review_scope": {
+    "boundary_cases": "Zero is admitted as an outer parameter and a possible existential witness. The third progression starts at index 32. Every sequence integer is at least eleven and equality in the prime lower bound is allowed.",
+    "correspondence": {
+      "conclusion": "For every natural parameter admitted by both exclusions, 149 is the least prime divisor of the corresponding integer. The Lean conjunction gives a prime, an attained divisor, and the minimum property.",
+      "correspondence": "Each decoded formula agrees with the frozen README and Lean statement. The original third conjecture gives the claimed value and progression, and its coverage phrase refers to the two preceding progressions.",
+      "definitions": "Natural indices and exponents reproduce the nested powers in the NAME field. The product and final subtraction are computed in the integers. The least prime divisor is characterized by primality, divisibility and a universal lower bound.",
+      "hypotheses": "Both independently quantified natural progression membership exclusions are required. They express the manuscript’s disclosed conditional reading of Wu’s coverage phrase, with witnesses starting at zero and ranging without bound.",
+      "reviewer": "site-review-rIvpMu-vO3fulRvq3GLb5CcBP_5kZEB_a74FNGAhZJQ",
+      "scope": "The whole third conjecture is registered under the stated conditional progression interpretation across the unbounded natural domain. The exact quantified reading is a disclosed formalization choice and confirmation of author intent remains unavailable.",
+      "source_statement": "OEIS A227244 revision 54 preserves Wu’s third conjecture in the FORMULA block dated July 10, 2026. The NAME field defines the sequence and the two preceding conjectures specify the excluded progressions."
+    },
+    "dependencies": "The target imports Mathlib and uses standard natural and integer arithmetic, primality and divisibility. The proof wrapper directly invokes the fixed Trureturing result, with compilation and validation assigned to topic CI.",
+    "domains": "The outer parameter, progression witnesses, exponents and comparison primes are natural numbers. Divisibility is between integers.",
+    "nonvacuity": "The outer parameter zero produces index 32, which belongs to neither excluded progression. The OEIS entry records that its value is 149.",
+    "preparer": "site-publication-8b0195a202ad73617e4e510d2e5931b1a2ff44ea",
+    "reviewer": "site-review-rIvpMu-vO3fulRvq3GLb5CcBP_5kZEB_a74FNGAhZJQ",
+    "source_sha256": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751",
+    "target_digest": "90ed5b8e0cd45769936a072ca72f1591e15271bfbcb71707f601005740212d6e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Chai Wah Wu"
+    ],
+    "locator": "Revision 54, Conjecture 3 in the FORMULA field of Wu’s contribution dated 10 July 2026. Conjectures 1 and 2 in the same contribution specify the two progressions. The NAME field defines the sequence.",
+    "path": "README.md",
+    "prior_credit": "Chai Wah Wu posed the conjecture. The fixed TrureTuring theorem proves the conditional interpretation in terms of progression membership, including primality, divisibility and the lower bound for every prime divisor.",
+    "revision": "8b0195a202ad73617e4e510d2e5931b1a2ff44ea",
+    "sha256": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751"
+  },
+  "source_digest": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751",
+  "sources": {
+    "README.md": {
+      "sha256": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ,\n    (¬ ∃ k : ℕ, 72*n+32 = 20*k+16) →\n    (¬ ∃ k : ℕ, 72*n+32 = 220*k+8) →\n    Nat.Prime 149 ∧\n    (149 : ℤ) ∣ (((2 : ℤ) ^ (2 ^ (72*n+32)) + 1) *\n      2 ^ (2 ^ (2 ^ (72*n+32))) - 1) ∧\n    ∀ q : ℕ, Nat.Prime q →\n      (q : ℤ) ∣ (((2 : ℤ) ^ (2 ^ (72*n+32)) + 1) *\n        2 ^ (2 ^ (2 ^ (72*n+32))) - 1) → 149 ≤ q\n",
+    "state": "preparing",
+    "target_digest": "90ed5b8e0cd45769936a072ca72f1591e15271bfbcb71707f601005740212d6e"
+  },
+  "target_id": "proposition"
+}

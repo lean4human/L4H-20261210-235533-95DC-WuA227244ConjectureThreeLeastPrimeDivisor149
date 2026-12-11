@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n equal to zero the index is 32. No positive-index onset or limiting threshold is imposed.",
+      "clause": "domain",
+      "conclusion": "Every admissible n requires the complete least prime divisor assertion in the positive direction.",
+      "definitions": "The natural parameter n determines the index by multiplying by 72 and adding 32.",
+      "dependencies": "Mathlib natural numbers and ordinary natural arithmetic supply the binder and index operations.",
+      "hypotheses": "The subsequent implications impose exactly the independently quantified progression exclusions disclosed in the manuscript.",
+      "nonvacuity": "Index 32 lies in neither excluded progression, so both premises are simultaneously satisfiable.",
+      "quantifiers": "The outer universal binder ranges over every natural number, including zero and without an upper limit.",
+      "scope_and_credit": "Wu gave the natural parameter range in the July 2026 FORMULA entry. The precise quantified interpretation is disclosed.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At m equal to zero the factors are three and four, giving eleven after subtraction. For all natural m the integer is at least eleven.",
+      "clause": "integer-definition",
+      "conclusion": "The two divisibility assertions refer to the identical signed integer defined by the original entry.",
+      "definitions": "The manuscript reproduces the OEIS NAME formula. The exponents are nested natural powers and the outer factors and subtraction are integer operations.",
+      "dependencies": "Mathlib supplies integer powers with natural exponents and integer divisibility. The upstream theorem uses the same expanded expression.",
+      "hypotheses": "The two exclusion hypotheses restrict the proposed family. No additional hypothesis on the integer definition is required.",
+      "nonvacuity": "The integer is positive and greater than one for every allowed index, so a least prime divisor exists in the usual arithmetic meaning.",
+      "quantifiers": "The definition in the manuscript applies to every natural m. The proposition substitutes the natural index obtained from n in both divisibility expressions.",
+      "scope_and_credit": "The sequence definition appears in OEIS, whose entry was created by Arkadiusz Wesolowski. Wu authored the later third conjecture and Trureturing supplies its formal proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first progression intersects the outer family at n congruent to two modulo five, beginning at n equal to two.",
+      "clause": "first-exclusion",
+      "conclusion": "The least prime divisor conclusion is required when this exclusion and the second exclusion both hold.",
+      "definitions": "The first excluded index progression multiplies a natural witness by 20 and adds 16, as in Conjecture 1.",
+      "dependencies": "The premise uses natural equality and existential quantification. The fixed theorem has the identical premise and uses its hypothesis.",
+      "hypotheses": "The first negated existential is a premise of the implication, using the disclosed index progression interpretation of coverage.",
+      "nonvacuity": "At n equal to zero the index 32 requires a nonintegral witness in the first progression, so the exclusion holds.",
+      "quantifiers": "For each outer natural n, the first existential binder ranges over all natural witnesses, including zero.",
+      "scope_and_credit": "Wu stated the first progression and referenced it in the third conjecture. The negated existential expresses the disclosed interpretation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness range includes zero. The intersection with the outer progression is n congruent to eighteen modulo fifty-five.",
+      "clause": "second-exclusion",
+      "conclusion": "The positive conditional assertion uses 149 at indices lying outside both excluded progressions.",
+      "definitions": "The second excluded progression multiplies its natural witness by 220 and adds eight, matching the FORMULA entry for Conjecture 2.",
+      "dependencies": "Natural arithmetic and quantifiers express the second hypothesis. The fixed upstream theorem has the identical premise and uses it.",
+      "hypotheses": "The second negated existential is a distinct premise. Both exclusions are required before asserting the conclusion.",
+      "nonvacuity": "At n equal to zero index 32 is outside the second progression as well, so the two exclusions admit this concrete index.",
+      "quantifiers": "The second existential ranges independently over all naturals, with a witness independent of the first witness and of the outer parameter.",
+      "scope_and_credit": "Wu provided the second progression and named its coverage in Conjecture 3. The separate natural witness is part of the disclosed interpretation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The universal lower bound permits equality at 149, and natural primality excludes zero and one. The outer parameter can be zero.",
+      "clause": "least-prime-divisor",
+      "conclusion": "The conjunction establishes the minimum by exhibiting a prime divisor and requiring that no prime divisor is smaller, with the exact value 149.",
+      "definitions": "The least prime divisor equality is represented by primality of 149, divisibility by 149 in the integers, and the universal lower bound on prime divisors.",
+      "dependencies": "The fixed upstream theorem states precisely this conjunction and is cited directly in the solution wrapper pending topic CI.",
+      "hypotheses": "The conjunction follows from both noncoverage hypotheses. Each comparison prime must be prime and its integer cast must divide the signed expression.",
+      "nonvacuity": "Index 32 is admissible and Wu lists its value as 149 in the same OEIS revision. The exhibited divisor in the conclusion ensures attainment.",
+      "quantifiers": "For every admissible natural n, the conclusion compares 149 with every natural q that is prime and divides the same integer.",
+      "scope_and_credit": "This is Wu’s independent third conjecture under the disclosed progression interpretation. The prior solution is credited to the fixed Trureturing theorem.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b5a3e6d07c0c75c841244282b4e47f1f31013229fc588e00e0d8d553beab0c76",
+  "repository": "lean4human/L4H-20261210-235533-95DC-WuA227244ConjectureThreeLeastPrimeDivisor149",
+  "reviewer_operation": "site-review-rIvpMu-vO3fulRvq3GLb5CcBP_5kZEB_a74FNGAhZJQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The external OEIS NAME, OFFSET and July 10, 2026 FORMULA block in revision 54 provide the integer sequence, all natural indices, Conjecture 3 and the two referenced progressions. The frozen manuscript explicitly adopts the progression-index conditional interpretation of coverage. Each exclusion is independently quantified over natural witnesses and the equality to 149 is expressed as primality, divisibility and a lower bound on every prime divisor. The five anchored clauses account for the complete frozen proposition, including the unbounded domain and positive proof direction. The interpretation is disclosed in the manuscript and upstream dossier. Confirmation of author intent and global priority remains unavailable.",
+  "source_digest": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751",
+  "target_id": "proposition"
+}
