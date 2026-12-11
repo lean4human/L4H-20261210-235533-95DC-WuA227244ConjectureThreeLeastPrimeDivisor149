@@ -24,6 +24,30 @@
           "value": "该条件等式确定了整条无限等差数列上剔除前两个猜想所覆盖的下标后，各项的最小素因子。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero is admitted as an outer parameter and a possible existential witness. The third progression starts at index 32. Every sequence integer is at least eleven and equality in the prime lower bound is allowed.",
+        "correspondence": {
+          "conclusion": "For every natural parameter admitted by both exclusions, 149 is the least prime divisor of the corresponding integer. The Lean conjunction gives a prime, an attained divisor, and the minimum property.",
+          "correspondence": "Each decoded formula agrees with the frozen README and Lean statement. The original third conjecture gives the claimed value and progression, and its coverage phrase refers to the two preceding progressions.",
+          "definitions": "Natural indices and exponents reproduce the nested powers in the NAME field. The product and final subtraction are computed in the integers. The least prime divisor is characterized by primality, divisibility and a universal lower bound.",
+          "hypotheses": "Both independently quantified natural progression membership exclusions are required. They express the manuscript’s disclosed conditional reading of Wu’s coverage phrase, with witnesses starting at zero and ranging without bound.",
+          "reviewer": "site-review-rIvpMu-vO3fulRvq3GLb5CcBP_5kZEB_a74FNGAhZJQ",
+          "scope": "The whole third conjecture is registered under the stated conditional progression interpretation across the unbounded natural domain. The exact quantified reading is a disclosed formalization choice and confirmation of author intent remains unavailable.",
+          "source_statement": "OEIS A227244 revision 54 preserves Wu’s third conjecture in the FORMULA block dated July 10, 2026. The NAME field defines the sequence and the two preceding conjectures specify the excluded progressions."
+        },
+        "dependencies": "The target imports Mathlib and uses standard natural and integer arithmetic, primality and divisibility. The proof wrapper directly invokes the fixed Trureturing result, with compilation and validation assigned to topic CI.",
+        "domains": "The outer parameter, progression witnesses, exponents and comparison primes are natural numbers. Divisibility is between integers.",
+        "evidence": {
+          "audit_sha256": "a60f9e4614275a29c78af19b2f30a19d557108961e9865d0165629e64b96b99d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b5a3e6d07c0c75c841244282b4e47f1f31013229fc588e00e0d8d553beab0c76"
+        },
+        "nonvacuity": "The outer parameter zero produces index 32, which belongs to neither excluded progression. The OEIS entry records that its value is 149.",
+        "preparer": "site-publication-8b0195a202ad73617e4e510d2e5931b1a2ff44ea",
+        "reviewer": "site-review-rIvpMu-vO3fulRvq3GLb5CcBP_5kZEB_a74FNGAhZJQ",
+        "source_sha256": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751",
+        "target_digest": "90ed5b8e0cd45769936a072ca72f1591e15271bfbcb71707f601005740212d6e"
+      },
       "source": {
         "authors": [
           "Chai Wah Wu"
@@ -34,7 +58,7 @@
         "revision": "8b0195a202ad73617e4e510d2e5931b1a2ff44ea",
         "sha256": "910f5e6a5af5835c532282fad5169937f0513ffe823bfbc31f9eb6ad1dd17751"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "90ed5b8e0cd45769936a072ca72f1591e15271bfbcb71707f601005740212d6e"
     }
   }
